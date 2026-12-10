@@ -7,7 +7,6 @@
     <meta name="description" content="Doğada Bir Adım sunar: Türkiye'nin kıyı balıkçıları, spin sevdalıları ve doğa aşıkları burada buluşuyor. Meralarını keşfet, hobidaşlarınla mesajlaş, en güncel raporları takip et.">
     <link rel="icon" type="image/png" href="kalama-logo.png">
 
-    <!-- Sosyal Medya / WhatsApp Paylaşım Önizlemesi -->
     <meta property="og:title" content="Kalama - Türkiye'nin Balıkçı Buluşma Noktası">
     <meta property="og:description" content="Kalama sesiyle başlar en güzel hikaye. Meralarını keşfet, hobidaşlarınla mesajlaş, en güncel raporları takip et.">
     <meta property="og:image" content="https://kalama.tr/kalama-logo.png">
@@ -17,8 +16,7 @@
     <style>
         :root {
             --bg-deep: #060d16;
-            --bg-mid: #0b1624;
-            --card-bg: rgba(15, 28, 46, 0.72);
+            --card-bg: rgba(15, 28, 46, 0.75);
             --card-border: rgba(56, 189, 248, 0.16);
             --accent: #00b4d8;
             --accent-bright: #38bdf8;
@@ -58,34 +56,27 @@
             background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 28px;
-            padding: 36px 26px 30px;
+            padding: 36px 24px 30px;
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             box-shadow:
                 0 24px 60px rgba(0, 0, 0, 0.55),
                 inset 0 1px 0 rgba(255, 255, 255, 0.06);
-            animation: fadeUp 0.55s ease-out both;
+            animation: fadeUp 0.5s ease-out both;
         }
 
         @keyframes fadeUp {
-            from {
-                opacity: 0;
-                transform: translateY(14px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
         .logo-wrap {
-            position: relative;
             width: 108px;
             height: 108px;
             margin: 0 auto 18px;
             padding: 4px;
             border-radius: 50%;
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.75), rgba(0, 119, 182, 0.25));
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.8), rgba(0, 119, 182, 0.25));
             box-shadow: 0 0 28px rgba(0, 180, 216, 0.35);
         }
 
@@ -142,7 +133,7 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 8px;
-            margin-bottom: 28px;
+            margin-bottom: 26px;
         }
 
         .tag {
@@ -157,7 +148,7 @@
         .button-group {
             display: flex;
             flex-direction: column;
-            gap: 13px;
+            gap: 12px;
             align-items: center;
         }
 
@@ -189,7 +180,7 @@
             box-shadow: 0 8px 24px rgba(0, 180, 216, 0.35);
         }
 
-        .btn-web:hover {
+        .btn-web:hover, .btn-web:active {
             transform: translateY(-2px);
             box-shadow: 0 12px 28px rgba(0, 180, 216, 0.5);
         }
@@ -201,7 +192,7 @@
             box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
         }
 
-        .btn-play:hover {
+        .btn-play:hover, .btn-play:active {
             transform: translateY(-2px);
             background: rgba(30, 41, 59, 0.95);
             border-color: rgba(56, 189, 248, 0.45);
@@ -237,57 +228,54 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 6px;
-            padding: 12px 8px;
-            border-radius: 14px;
-            background: rgba(15, 23, 42, 0.65);
-            border: 1px solid rgba(148, 163, 184, 0.16);
-            color: #e2e8f0;
+            gap: 5px;
+            padding: 13px 6px;
+            border-radius: 16px;
             text-decoration: none;
-            font-size: 0.78rem;
-            font-weight: 600;
-            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+            color: #f8fafc;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
         }
 
         .social-btn svg {
-            width: 22px;
-            height: 22px;
-            transition: transform 0.2s ease;
+            width: 23px;
+            height: 23px;
         }
 
-        .social-btn:hover {
+        .social-btn:hover, .social-btn:active {
             transform: translateY(-2px);
         }
 
-        .social-btn:hover svg {
-            transform: scale(1.08);
-        }
-
-        .social-yt:hover {
-            border-color: rgba(255, 0, 0, 0.55);
+        .social-yt {
             background: rgba(255, 0, 0, 0.12);
-            box-shadow: 0 6px 18px rgba(255, 0, 0, 0.18);
-            color: #ffffff;
+            border: 1px solid rgba(255, 68, 68, 0.38);
+            box-shadow: 0 4px 14px rgba(255, 0, 0, 0.12);
         }
+        .social-yt svg { color: #ff4444; }
+        .social-yt:hover { background: rgba(255, 0, 0, 0.2); }
 
-        .social-ig:hover {
-            border-color: rgba(225, 48, 108, 0.55);
+        .social-ig {
             background: rgba(225, 48, 108, 0.12);
-            box-shadow: 0 6px 18px rgba(225, 48, 108, 0.2);
-            color: #ffffff;
+            border: 1px solid rgba(225, 48, 108, 0.38);
+            box-shadow: 0 4px 14px rgba(225, 48, 108, 0.12);
         }
+        .social-ig svg { color: #f472b6; }
+        .social-ig:hover { background: rgba(225, 48, 108, 0.2); }
 
-        .social-x:hover {
-            border-color: rgba(248, 250, 252, 0.55);
-            background: rgba(248, 250, 252, 0.1);
-            box-shadow: 0 6px 18px rgba(255, 255, 255, 0.12);
-            color: #ffffff;
+        .social-x {
+            background: rgba(248, 250, 252, 0.08);
+            border: 1px solid rgba(248, 250, 252, 0.28);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
         }
+        .social-x svg { color: #ffffff; }
+        .social-x:hover { background: rgba(248, 250, 252, 0.15); }
 
         .social-handle {
-            font-size: 0.68rem;
-            color: var(--text-muted);
+            font-size: 0.67rem;
+            color: #cbd5e1;
             font-weight: 500;
+            opacity: 0.85;
         }
 
         footer {
@@ -297,15 +285,11 @@
         }
 
         @media (max-width: 380px) {
-            .card {
-                padding: 28px 18px 24px;
-            }
-            h1 {
-                font-size: 2rem;
-            }
-            .social-handle {
-                display: none;
-            }
+            .card { padding: 28px 16px 24px; }
+            h1 { font-size: 2rem; }
+            .social-grid { gap: 8px; }
+            .social-btn { padding: 11px 4px; font-size: 0.76rem; }
+            .social-handle { font-size: 0.62rem; }
         }
     </style>
 </head>
@@ -331,7 +315,6 @@
         </div>
 
         <div class="button-group">
-            <!-- Web Uygulaması -->
             <a href="https://app.kalama.tr" class="btn btn-web">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
@@ -341,7 +324,6 @@
                 Web'de Aç &amp; Giriş Yap
             </a>
 
-            <!-- Google Play -->
             <a href="https://play.google.com/store/apps/details?id=com.dogadabiradim.kalama" target="_blank" rel="noopener noreferrer" class="btn btn-play">
                 <svg viewBox="0 0 24 24">
                     <path fill="currentColor" d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L14.4,12.71L16.81,10.3L21.41,12.92C22.19,13.37 22.19,14.05 21.41,14.5L16.81,15.12M15.53,16.2L4.69,22.45L13.34,13.8L15.53,16.2M15.53,7.8L13.34,10.2L4.69,1.55L15.53,7.8Z" />
@@ -353,7 +335,6 @@
         <div class="divider">Bizi Takip Et</div>
 
         <div class="social-grid">
-            <!-- YouTube -->
             <a href="https://www.youtube.com/@Kalama.tr" target="_blank" rel="noopener noreferrer" class="social-btn social-yt" aria-label="Kalama YouTube">
                 <svg viewBox="0 0 24 24" fill="currentColor">
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
@@ -362,7 +343,27 @@
                 <span class="social-handle">@Kalama.tr</span>
             </a>
 
-            <!-- Instagram -->
             <a href="https://www.instagram.com/kalama.tr" target="_blank" rel="noopener noreferrer" class="social-btn social-ig" aria-label="Kalama Instagram">
                 <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                <span>Instagram</span>
+                <span class="social-handle">@kalama.tr</span>
+            </a>
+
+            <a href="https://x.com/kalamatrx" target="_blank" rel="noopener noreferrer" class="social-btn social-x" aria-label="Kalama X">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                <span>X</span>
+                <span class="social-handle">@kalamatrx</span>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 Kalama / Doğada Bir Adım. Tüm hakları saklıdır.
+    </footer>
+
+</body>
+</html>
