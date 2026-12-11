@@ -341,7 +341,16 @@
             font-weight: 600;
         }
 
-        /* Sosyal Medya Bölümü */
+        .about-meta a {
+            color: var(--accent-bright);
+            text-decoration: none;
+        }
+
+        .about-meta a:hover {
+            text-decoration: underline;
+        }
+
+        /* İletişim & Sosyal Medya Bölümü */
         .social-section {
             width: 100%;
             max-width: 720px;
@@ -356,6 +365,100 @@
             color: var(--text-muted);
             margin-bottom: 18px;
             font-weight: 600;
+        }
+
+        .mail-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+            border-radius: 16px;
+            background: rgba(0, 180, 216, 0.09);
+            border: 1px solid rgba(56, 189, 248, 0.32);
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .mail-bar:hover {
+            background: rgba(0, 180, 216, 0.14);
+            border-color: rgba(56, 189, 248, 0.5);
+        }
+
+        .mail-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #f8fafc;
+            min-width: 0;
+            flex: 1;
+            text-align: left;
+        }
+
+        .mail-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(0, 180, 216, 0.18);
+            color: var(--accent-bright);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .mail-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .mail-text {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .mail-label {
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent-bright);
+        }
+
+        .mail-address {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #ffffff;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .copy-btn {
+            background: rgba(15, 23, 42, 0.75);
+            color: var(--text-soft);
+            border: 1px solid rgba(148, 163, 184, 0.28);
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: rgba(30, 41, 59, 0.95);
+            color: #ffffff;
+            border-color: rgba(56, 189, 248, 0.5);
+        }
+
+        .copy-btn.copied {
+            background: rgba(16, 185, 129, 0.18);
+            border-color: rgba(52, 211, 153, 0.5);
+            color: #6ee7b7;
         }
 
         .social-grid {
@@ -439,6 +542,15 @@
             color: #64748b;
         }
 
+        footer a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--accent-bright);
+        }
+
         /* Mobil Uyum */
         @media (max-width: 768px) {
             .nav-inner {
@@ -461,6 +573,9 @@
             .about-grid {
                 grid-template-columns: 1fr;
                 gap: 12px;
+            }
+            .mail-bar {
+                padding: 12px 14px;
             }
             .social-grid {
                 grid-template-columns: 1fr;
@@ -560,11 +675,29 @@
                 <span><strong>Geliştirici:</strong> Doğada Bir Adım</span>
                 <span><strong>Kapsam:</strong> Tüm Türkiye Kıyıları &amp; İçsular</span>
                 <span><strong>Platform:</strong> Web (PWA) &amp; Android</span>
+                <span><strong>İletişim:</strong> <a href="mailto:info@kalama.tr">info@kalama.tr</a></span>
             </div>
         </section>
 
         <section class="social-section">
-            <div class="social-title">Bizi Takip Et</div>
+            <div class="social-title">Bize Ulaş &amp; Takip Et</div>
+
+            <div class="mail-bar">
+                <a href="mailto:info@kalama.tr" class="mail-link" aria-label="Kalama E-posta">
+                    <div class="mail-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                    </div>
+                    <div class="mail-text">
+                        <span class="mail-label">Destek &amp; İş Birliği E-postası</span>
+                        <span class="mail-address">info@kalama.tr</span>
+                    </div>
+                </a>
+                <button type="button" class="copy-btn" id="copy-mail-btn" onclick="copyMail()">Kopyala</button>
+            </div>
+
             <div class="social-grid">
                 <a href="https://www.youtube.com/@kalama.tr-youtube" target="_blank" rel="noopener noreferrer" class="social-btn social-yt" aria-label="Kalama YouTube">
                     <svg viewBox="0 0 24 24" fill="currentColor">
@@ -600,8 +733,40 @@
     </main>
 
     <footer>
-        © 2026 Kalama / Doğada Bir Adım. Tüm hakları saklıdır.
+        © 2026 Kalama / Doğada Bir Adım. Tüm hakları saklıdır. · <a href="mailto:info@kalama.tr">info@kalama.tr</a>
     </footer>
+
+    <script>
+        function copyMail() {
+            const email = 'info@kalama.tr';
+            const btn = document.getElementById('copy-mail-btn');
+
+            function showCopied() {
+                btn.textContent = 'Kopyalandı ✓';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.textContent = 'Kopyala';
+                    btn.classList.remove('copied');
+                }, 2000);
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email).then(showCopied).catch(fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+
+            function fallbackCopy() {
+                const input = document.createElement('input');
+                input.value = email;
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand('copy');
+                document.body.removeChild(input);
+                showCopied();
+            }
+        }
+    </script>
 
 </body>
 </html>
